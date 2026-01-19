@@ -89,6 +89,22 @@ macro.
 6. You've now created a macro. Use it by setting the chosen profile and pressing
 the chosen macro key.
 
+## Editing macro files
+The macros are stored as xml files in `/home/<specified_user>/.local/share/sidewinderd/<profile>/<button>.xml`. There's one file for each button.
+The meaning of the key events can be found at [github.com/torvalds/linux/blob/master/include/uapi/linux/input-event-codes.h](https://github.com/torvalds/linux/blob/master/include/uapi/linux/input-event-codes.h)
+
+### Example: assigning Play/Pause Media Key to G1 on M1 profile
+
+1. Open file `~/.local/share/sidewinderd/profile_1/s1.xml`. If it doesn't exist, create it.
+2. Look up your desired keycode under [here](https://github.com/torvalds/linux/blob/master/include/uapi/linux/input-event-codes.h). In our example, it's KEY_PLAYPAUSE = 164.
+3. Replace the content of `s1.xml` by the following:
+```Xml
+<Macro>
+    <KeyBoardEvent Down="true">164</KeyBoardEvent>
+    <KeyBoardEvent Down="false">164</KeyBoardEvent>
+</Macro>
+```
+Now your G1 Key should act like Play/Pause button.
 
 ## Contribution
 
