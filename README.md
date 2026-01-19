@@ -23,8 +23,10 @@ distribution. Currently maintained packages:
 
   * Arch Linux: https://aur.archlinux.org/packages/sidewinderd/
 
+
 If there are no packages available for your Linux distribution, please proceed
-with the manual installation from source:
+with the manual installation from source.  
+For ubuntu there are dedicated [installation instructions in the wiki](https://github.com/tolga9009/sidewinderd/wiki/Installation). For all other distributions:
 
 1. Install the following dependencies. Please refer to your specific Linux
 distribution, as package names might differ.
